@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-label="Contribution streak for No0ffence: 110 total contributions, 1 day current streak, 3 day longest streak">
+  <rect x="0.5" y="0.5" width="879" height="155" rx="11.5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+
+  <line x1="293" y1="26" x2="293" y2="130" stroke="#EAEEF2" stroke-width="1"/>
+  <line x1="587" y1="26" x2="587" y2="130" stroke="#EAEEF2" stroke-width="1"/>
+
+  <text x="146" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#1F2328">110</text>
+  <text x="146" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#59636E">Total Contributions</text>
+  <text x="146" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#656D76">May 20, 2022 – Present</text>
+
+  <circle cx="440" cy="54" r="26" fill="none" stroke="#EAEEF2" stroke-width="3.5"/>
+  <circle cx="440" cy="54" r="26" fill="none" stroke="#0969DA" stroke-width="3.5" stroke-linecap="round" opacity="1" transform="rotate(-90 440 54)"/>
+  <text x="440" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#1F2328">1</text>
+  <text x="440" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0969DA">Current Streak</text>
+  <text x="440" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#656D76">Dec 6, 2026</text>
+
+  <text x="734" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#1F2328">3</text>
+  <text x="734" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#59636E">Longest Streak (days)</text>
+  <text x="734" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#656D76">Sep 4 – Sep 6, 2026</text>
+</svg>
