@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-label="Contribution streak for No0ffence: 163 total contributions, 1 day current streak, 3 day longest streak">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-label="Contribution streak for No0ffence: 163 total contributions, 0 day current streak, 3 day longest streak">
   <rect x="0.5" y="0.5" width="879" height="155" rx="11.5" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
 
   <line x1="293" y1="26" x2="293" y2="130" stroke="#21262D" stroke-width="1"/>
@@ -9,10 +9,10 @@
   <text x="146" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E7681">May 20, 2022 – Present</text>
 
   <circle cx="440" cy="54" r="26" fill="none" stroke="#21262D" stroke-width="3.5"/>
-  <circle cx="440" cy="54" r="26" fill="none" stroke="#58A6FF" stroke-width="3.5" stroke-linecap="round" opacity="1" transform="rotate(-90 440 54)"/>
-  <text x="440" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#F0F6FC">1</text>
+  <circle cx="440" cy="54" r="26" fill="none" stroke="#58A6FF" stroke-width="3.5" stroke-linecap="round" opacity="0.45" stroke-dasharray="42 164" transform="rotate(-90 440 54)"/>
+  <text x="440" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#F0F6FC">0</text>
   <text x="440" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#58A6FF">Current Streak</text>
-  <text x="440" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E7681">Dec 6, 2026</text>
+  <text x="440" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#6E7681">Last active: Dec 6, 2026</text>
 
   <text x="734" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#F0F6FC">3</text>
   <text x="734" y="102" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8B949E">Longest Streak (days)</text>
