@@ -55,7 +55,6 @@ I focus on writing clean, modular Python and building applied AI/ML systems, bac
 
 | Project | Language | Overview |
 | :--- | :---: | :--- |
-| [`ai-ml_discovery`](https://github.com/No0ffence/ai-ml_discovery) | `Python` | 42 AI/ML Discovery track exploring rule-based agents, expert systems, and applied ML foundations |
 | [`Python_Modules`](https://github.com/No0ffence/Python_Modules) | `Python` | 11-module 42 Python curriculum covering OOP, static typing, generators, design patterns, and architecture |
 | [`Jeopardy--Question-Answering-Bot`](https://github.com/No0ffence/Jeopardy--Question-Answering-Bot) | `Python` | NLP question-answering bot powered by Gensim Doc2Vec document embeddings and NLTK tokenization |
 | [`Push_swap`](https://github.com/No0ffence/Push_swap) | `C` | Stack sorting engine with adaptive disorder-based strategy selection (`simple` / `medium` / `complex`) and `--bench` telemetry |
